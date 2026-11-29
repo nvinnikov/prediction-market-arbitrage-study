@@ -1,8 +1,17 @@
 # Prediction markets: forks and a hedged bet
 
+| | |
+|---|---|
+| **Purpose** | Money: find out whether prediction-market forks or a hedged bet pay after fees on real order books, before any capital. Also a public record of a negative result. |
+| **Question** | Can a basket of Polymarket outcomes, the same outcome on Polymarket and Kalshi, or a Polymarket bet on a crypto level hedged with a perpetual pay whatever happens, after fees, on real books? |
+| **Status** | Closed since 2026-11-26, negative result. No real money. |
+| **Verdict** | No. Internal forks: $29 on $5,710. Same question on both venues, short-dated: $138 before resolution rules and access were checked. The hedged bet's gain came from Bitcoin falling and turns negative when hedged finely. |
+| **Decision** | Taken on 2026-11-26: closed. |
+| **Runs** | Nothing on a schedule. |
+| **Conclusions** | [CLAIMS.md](CLAIMS.md) |
+
 Can a basket of Polymarket outcomes, the same outcome bought on Polymarket and on Kalshi, or a Polymarket bet on a
 crypto level hedged with the coin's perpetual, pay whatever happens, after fees and on real order books?
-**Status: closed, negative result. No real money.**
 
 ## In short
 
